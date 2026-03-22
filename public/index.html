@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Shop Express</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌍 Shop Express</h1>
+  <p>Commande depuis Amazon, Shein, Alibaba</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Ajouter produit</h2>
+    <input id="name" placeholder="Nom produit">
+    <input id="link" placeholder="Lien produit">
+    <input id="qty" type="number" value="1">
+    <button onclick="addToCart()">Ajouter au panier</button>
+  </div>
+
+  <div class="card">
+    <h2>🛒 Panier</h2>
+    <div id="cart"></div>
+  </div>
+
+  <div class="card">
+    <h2>Commande</h2>
+    <input id="phone" placeholder="WhatsApp (228...)">
+    <input id="address" placeholder="Adresse livraison">
+    <button onclick="checkout()">Commander</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
